@@ -1,0 +1,18 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Rendezvous extends Model
+{
+    protected $table = 'rendezvous';
+    public $timestamps = false; // <-- ajoute cette ligne
+
+    protected $fillable = [
+        'statut',
+        'created_at',
+        'client_id',
+        'creneau_id'
+    ];
+}
